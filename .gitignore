@@ -1,0 +1,32 @@
+# ----------------------------
+# Simulation Files
+# ----------------------------
+*.vcd
+*.vvp
+
+# Executables
+*_sim
+a.out
+
+# Generated Schematics
+*.dot
+
+# GTKWave Save Files
+*.gtkw
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.bak
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Yosys Temporary Files
+yosys.log
